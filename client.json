@@ -1,0 +1,16 @@
+{
+  "client_id": "https://ar2ro12330.github.io/turokia-cliente/client.json",
+  "client_name": "TurokIA",
+  "client_uri": "https://ar2ro12330.github.io/turokia-cliente/",
+  "redirect_uris": [
+    "http://127.0.0.1:4317/api/mcp/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none"
+}
